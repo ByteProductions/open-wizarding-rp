@@ -11,5 +11,5 @@
     "test": "npm run build && node --test tests/*.test.cjs",
     "check": "npm test && python scripts/check_repository.py"
   },
-  "devDependencies": { "typescript": "7.0.2" }
+  "devDependencies": { "typescript": "7.1.2" }
 }
